@@ -13,13 +13,13 @@
 
 The following cryptocurrencies are currently supported:
 
-| Name       | Token  | Comment                                                                                               |
-| ---------- | ------ | ----------------------------------------------------------------------------------------------------- |
-| Bitcoin    | ckBTC  | High speed, low transaction costs are enabled via decentralized chain keys.                           |
-| Ethereum   | ckETH  | High speed, low transaction costs are enabled via decentralized chain keys.                           |
-| US Dollar  | ckUSDC | High speed, low transaction costs are enabled via decentralized chain keys.                           |
-| ICP Cycles | XDR    | The native utility token of the Internet Computer, tied in price to the IMF XDR basket of currencies. |
-| ICP        | ICP    | The governance token of the Internet Computer.                                                        |
+| Name       | Token   | Comment                                                                                               |
+| ---------- | ------- | ----------------------------------------------------------------------------------------------------- |
+| Bitcoin    | ckBTC   | High speed, low transaction costs are enabled via decentralized chain keys.                           |
+| Ethereum   | ckETH   | High speed, low transaction costs are enabled via decentralized chain keys.                           |
+| US Dollar  | ckUSDC  | High speed, low transaction costs are enabled via decentralized chain keys.                           |
+| ICP Cycles | TCYCLES | The native utility token of the Internet Computer, tied in price to the IMF XDR basket of currencies. |
+| ICP        | ICP     | The governance token of the Internet Computer.                                                        |
 
 And many more. All tokens that support the ICRC-2 standard can be used. We are considering how best to add other currencies such as native Eth; ck\* tokens provide fast and inexpensive settlement but there will be use cases where native tokens may be wanted.
 

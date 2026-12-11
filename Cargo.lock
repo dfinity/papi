@@ -484,7 +484,7 @@ dependencies = [
 
 [[package]]
 name = "example-paid-service-api"
-version = "0.2.0-alpha.1.1"
+version = "0.2.0"
 dependencies = [
  "candid",
  "serde",
@@ -493,7 +493,7 @@ dependencies = [
 
 [[package]]
 name = "example_app_backend"
-version = "0.2.0-alpha.1.1"
+version = "0.2.0"
 dependencies = [
  "candid",
  "ic-cdk 0.20.3",
@@ -504,7 +504,7 @@ dependencies = [
 
 [[package]]
 name = "example_paid_service"
-version = "0.2.0-alpha.1.1"
+version = "0.2.0"
 dependencies = [
  "candid",
  "example-paid-service-api",
@@ -917,7 +917,7 @@ dependencies = [
 
 [[package]]
 name = "ic-cycles-ledger-client"
-version = "0.2.0-alpha.1.1"
+version = "0.2.0"
 dependencies = [
  "candid",
  "ic-cdk 0.20.3",
@@ -975,7 +975,7 @@ dependencies = [
 
 [[package]]
 name = "ic-papi"
-version = "0.2.0-alpha.1.1"
+version = "0.2.0"
 dependencies = [
  "ic-papi-api",
  "ic-papi-guard",
@@ -983,7 +983,7 @@ dependencies = [
 
 [[package]]
 name = "ic-papi-api"
-version = "0.2.0-alpha.1.1"
+version = "0.2.0"
 dependencies = [
  "candid",
  "hex",
@@ -995,7 +995,7 @@ dependencies = [
 
 [[package]]
 name = "ic-papi-guard"
-version = "0.2.0-alpha.1.1"
+version = "0.2.0"
 dependencies = [
  "candid",
  "ic-cdk 0.20.3",

@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- **Breaking:** `ic_papi_api::TokenAmount` is now `u128` (was `u64`).
+- **Breaking:** `ic_papi_api::caller::TokenAmount` is now `u128` (was `u64`).
 - **Breaking:** `ic-cycles-ledger-client` methods are named like the Candid methods (`icrc_1_*` → `icrc1_*`, `icrc_2_*` → `icrc2_*`) and return `ic_cdk::call::CallResult<T>` instead of a one-element tuple.
 - `ic-cycles-ledger-client` makes its calls with `Call::bounded_wait`.
 - `VendorPaymentConfig` implements `CandidType` and `Deserialize`.
